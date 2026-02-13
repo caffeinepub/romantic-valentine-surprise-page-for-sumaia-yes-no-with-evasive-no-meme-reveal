@@ -1,2 +1,3 @@
-# romantic-valentine-surprise-page-for-sumaia-yes-no-with-evasive-no-meme-reveal
-Exported from Caffeine project: Romantic Valentine Surprise Page for Sumaia (Yes/No with evasive No + meme reveal)
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

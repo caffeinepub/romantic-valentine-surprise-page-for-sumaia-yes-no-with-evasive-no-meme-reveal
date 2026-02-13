@@ -1,0 +1,43 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-a-new-final-page-after-the-current-accepted-couple-photo-page-in-frontend-src-app-tsx-the-app-must-transition-to-this-new-page-when-the-user-swipes-slides-the-couple-photo-to-the-left-on-touch-pointer-devices",
+      "featureTitle": "Add a new final page after the current accepted/couple-photo page in frontend/src/App.tsx. The app must transition to this new page when the user swipes/slides the couple photo to the left on touch/pointer devices.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/hooks/useSwipeLeft.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-on-the-new-post-photo-page-display-exactly-this-message-text-including-capitalization-and-punctuation-thank-you-for-choosing-me-sumaia-thank-you-for-caring-thank-you-for-loving-the-way-you-love-thank-you-for-existing-and-making-this-world-beautiful-for-me-i-love-you-noor-ensure-the-page-matches-the-existing-romantic-theme-pink-white-palette-readable-typography-comfortable-spacing-and-is-responsive-for-ipad",
+      "featureTitle": "On the new post-photo page, display exactly this message text (including capitalization and punctuation): “Thank You for choosing me Sumaia. Thank you for caring. Thank you for loving the way you love. Thank you for existing and making this world beautiful for me. I LOVE YOU, Noor.” Ensure the page matches the existing romantic theme (pink/white palette, readable typography, comfortable spacing) and is responsive for iPad.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/FinalLoveMessage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

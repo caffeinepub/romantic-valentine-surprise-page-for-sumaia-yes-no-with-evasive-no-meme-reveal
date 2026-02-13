@@ -1,0 +1,8 @@
+{
+  "frontend/src/App.tsx": "Main app component with three-state flow (question → couple photo → final message) where the couple photo screen supports swipe-left/drag interaction to transition to the final message screen.",
+  "frontend/src/index.css": "Global styles with romantic pink-themed OKLCH color system for light and dark modes, custom animations for fade-in and pulse effects.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended pink/rose color palette, custom border radius, Inter font family, and animation utilities for the romantic theme.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are required for this frontend-only application.",
+  "frontend/src/hooks/useSwipeLeft.ts": "Custom React hook that normalizes pointer and touch drag tracking for left-swipe gesture detection, supporting both iPad touch and desktop pointer dragging with configurable threshold.",
+  "frontend/src/components/FinalLoveMessage.tsx": "Presentational component displaying the final romantic message from Noor to Sumaia with responsive typography and romantic pink-themed styling."
+}

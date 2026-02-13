@@ -1,0 +1,17 @@
+{
+  "backend/main.mo": "Minimal Motoko canister actor with no methods.",
+  "feature_evidence.json": "Feature evidence listing implemented features, related files, components, and test IDs.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing the purpose of main frontend files.",
+  "frontend/index.css": "Tailwind base styles and OKLCH color variables defining the pink romantic theme for light and dark modes.",
+  "frontend/index.html": "HTML entry point mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Main React component controlling the question → photo → message flow with evasive No button and swipe-left navigation.",
+  "frontend/src/components/FinalLoveMessage.tsx": "Component rendering the final romantic message with themed gradients, hearts, and responsive styling.",
+  "frontend/src/hooks/useActor.ts": "Hook creating and caching a backend actor based on Internet Identity authentication state.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context and provider for managing Internet Identity login, stored identities, and related status.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder hook indicating no backend queries are required.",
+  "frontend/src/hooks/useSwipeLeft.ts": "Custom hook detecting left-swipe gestures via pointer and touch events with a configurable threshold.",
+  "frontend/src/index.css": "Tailwind base and utilities with custom OKLCH CSS variables for light/dark themes and a set of animation helpers.",
+  "frontend/src/main.tsx": "Bootstraps the React app with React Query and an Internet Identity provider, importing global styles.",
+  "frontend/tailwind.config.js": "Tailwind config extending colors, typography, animations, and container settings using CSS variables and plugins.",
+  "project_state.json": "Project metadata describing features and requirements for an interactive romantic Valentine web page with gesture-based navigation."
+}

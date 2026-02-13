@@ -1,0 +1,67 @@
+{
+  "kind": "build_request",
+  "title": "Add swipe-left transition from couple photo page to a final love message page",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "text": "Add a new final page after the current accepted/couple-photo page in frontend/src/App.tsx. The app must transition to this new page when the user swipes/slides the couple photo to the left on touch/pointer devices.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create another page after the couple photo page. Where a message will be written after she sildes the image to the left."
+        ]
+      },
+      "acceptanceCriteria": [
+        "After clicking/tapping “Yes”, the app still shows the existing accepted page with the couple photo (/assets/IMG_5144.jpeg).",
+        "When the user performs a left swipe/drag gesture starting on the couple photo, the UI transitions to a new page (a distinct screen/state) after the swipe passes a reasonable threshold.",
+        "The swipe interaction works in Chrome on iPad (touch) and also with pointer dragging on desktop browsers.",
+        "The swipe interaction does not rely on hover-only behavior."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "On the new post-photo page, display exactly this message text (including capitalization and punctuation): “Thank You for choosing me Sumaia. Thank you for caring. Thank you for loving the way you love. Thank you for existing and making this world beautiful for me. I LOVE YOU, Noor.” Ensure the page matches the existing romantic theme (pink/white palette, readable typography, comfortable spacing) and is responsive for iPad.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "The message will be, “ Thank You for choosing me Sumaia. Thank you for caring. Thank you for loving the way you love. Thank you for existing and making this world beautiful for me. I LOVE YOU, Noor.\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "After a successful swipe-left on the couple photo page, the message page is shown and the full provided message is visible on-screen (with line wrapping as needed).",
+        "Text is legible on iPad Chrome without horizontal scrolling, and the layout remains visually consistent with the existing romantic styling.",
+        "No backend changes are required for this message page."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/components/ui (read-only shadcn components).",
+    "Do not modify the immutable hook files listed in SYSTEM_CONTEXT (compose them if needed, but do not edit).",
+    "Keep the backend as-is (single-actor Motoko; no new backend requirements for this change)."
+  ],
+  "nonGoals": [
+    "Adding routing across multiple URLs/pages; this change may be implemented as an additional UI state within the existing single-page experience.",
+    "Persisting progress/state across refreshes or storing the message in the backend."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

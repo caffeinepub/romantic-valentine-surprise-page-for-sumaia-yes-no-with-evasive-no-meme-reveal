@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Interactive romantic Valentine web page for Sumaia with Yes/No choices where No evasively moves and Yes reveals an accepted flow with an image, plus an additional post-image page revealed after the user slides/swipes the image left to show a long thank-you love message; optimized for Chrome on iPad.",
+  "architectural_notes": [
+    "Implement as a self-contained HTML/CSS/JS page optimized for mobile Safari/Chrome touch/hover behavior (iPad Chrome).",
+    "Support swapping the final-page displayed image via a static frontend asset (use user-provided image instead of the default couple/meme image).",
+    "Add a swipe/slide-left gesture on the accepted image page to navigate/reveal a final message page (ensure iPad Chrome touch support)."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-romantic-valentine-prompt-that-displays-the-question-sumaia-will-you-be-my-valentine-with-exactly-two-choices-yes-and-no",
+      "title": "Create a single-page romantic Valentine prompt that displays the question \"Sumaia, will you be my Valentine?\" with exactly two choices: \"Yes\" and \"No\".",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-evasive-no-behavior-when-the-user-hovers-or-points-at-the-no-button-it-moves-to-a-new-position-so-it-cannot-be-clicked-also-handle-touch-devices-by-moving-the-button-on-tap-press-attempts",
+      "title": "Implement the evasive \"No\" behavior: when the user hovers or points at the \"No\" button, it moves to a new position so it cannot be clicked; also handle touch devices by moving the button on tap/press attempts.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-yes-flow-when-the-user-clicks-taps-yes-display-a-meme-style-image-and-show-the-text-good-choice-prominently",
+      "title": "Implement the \"Yes\" flow: when the user clicks/taps \"Yes\", display a meme-style image and show the text \"Good choice\" prominently.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-romantic-theme-using-a-pink-and-white-color-palette-with-consistent-typography-spacing-and-decorative-elements-suitable-for-a-simple-romantic-surprise-page",
+      "title": "Apply a romantic theme using a pink-and-white color palette, with consistent typography, spacing, and decorative elements suitable for a simple romantic surprise page.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-experience-works-well-in-chrome-on-ipad-responsive-layout-large-tap-targets-and-no-hover-only-critical-interactions",
+      "title": "Ensure the experience works well in Chrome on iPad: responsive layout, large tap targets, and no hover-only critical interactions.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-required-generated-meme-image-as-a-static-asset-and-render-it-from-the-frontend-do-not-serve-images-via-the-backend",
+      "title": "Add the required generated meme image as a static asset and render it from the frontend (do not serve images via the backend).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-on-the-final-last-page-shown-after-the-user-clicks-taps-yes-the-accepted-state-in-frontend-src-app-tsx-replace-the-current-image-with-one-of-the-user-uploaded-images-img-5144-jpeg-or-img-5144-1-jpeg-so-that-this-uploaded-photo-is-displayed-instead-of-the-existing-couple-meme-image",
+      "title": "On the final/last page shown after the user clicks/taps \"Yes\" (the accepted state in frontend/src/App.tsx), replace the current image with one of the user-uploaded images (IMG_5144.jpeg or IMG_5144-1.jpeg) so that this uploaded photo is displayed instead of the existing couple/meme image.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-final-page-after-the-current-accepted-couple-photo-page-in-frontend-src-app-tsx-the-app-must-transition-to-this-new-page-when-the-user-swipes-slides-the-couple-photo-to-the-left-on-touch-pointer-devices",
+      "title": "Add a new final page after the current accepted/couple-photo page in frontend/src/App.tsx. The app must transition to this new page when the user swipes/slides the couple photo to the left on touch/pointer devices.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-on-the-new-post-photo-page-display-exactly-this-message-text-including-capitalization-and-punctuation-thank-you-for-choosing-me-sumaia-thank-you-for-caring-thank-you-for-loving-the-way-you-love-thank-you-for-existing-and-making-this-world-beautiful-for-me-i-love-you-noor-ensure-the-page-matches-the-existing-romantic-theme-pink-white-palette-readable-typography-comfortable-spacing-and-is-responsive-for-ipad",
+      "title": "On the new post-photo page, display exactly this message text (including capitalization and punctuation): “Thank You for choosing me Sumaia. Thank you for caring. Thank you for loving the way you love. Thank you for existing and making this world beautiful for me. I LOVE YOU, Noor.” Ensure the page matches the existing romantic theme (pink/white palette, readable typography, comfortable spacing) and is responsive for iPad.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build single-purpose romantic Valentine web page addressing Sumaia with Yes/No options; No moves away on hover; Yes shows 'Good choice' meme image; pink/white theme; runnable on iPad Chrome via HTML/CSS/JS.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Replace the final/last-page couple image with the user-provided image asset.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add an additional page after the couple/photo page: user slides/swipes the image to the left to reveal/display a message page containing the provided thank-you text ending with “I LOVE YOU, Noor.”",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Romantic Valentine Surprise Page for Sumaia (Yes/No with evasive No + meme reveal)",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Swipe-left transition from couple photo screen to final love message screen",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "summary": "Add a new post-photo screen and transition to it when the user swipes/drags the couple photo left with touch or pointer input.",
+      "acceptanceCriteria": [
+        "After clicking/tapping “Yes”, the app still shows the existing accepted page with the couple photo (/assets/IMG_5144.jpeg).",
+        "When the user performs a left swipe/drag gesture starting on the couple photo, the UI transitions to a new page (a distinct screen/state) after the swipe passes a reasonable threshold.",
+        "The swipe interaction works in Chrome on iPad (touch) and also with pointer dragging on desktop browsers.",
+        "The swipe interaction does not rely on hover-only behavior."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useSwipeLeft.ts",
+          "operation": "create",
+          "description": "Create a small React hook that normalizes pointer/touch drag tracking for a left-swipe gesture (start/move/end, delta, threshold detection), suitable for both iPad touch and desktop pointer dragging."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Refactor the current accepted boolean into a small screen/state flow (question -> couple photo -> final message). Keep the existing accepted/couple-photo UI and image source unchanged, and wire a left-swipe/drag interaction on the couple photo (via pointer events) that advances to the new final screen after a reasonable threshold; ensure touch devices are supported (no hover dependence) and add a smooth transition/animation for the swipe-to-next behavior."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Render the final romantic message screen after the swipe-left transition with the exact provided message text and responsive romantic styling for iPad.",
+      "acceptanceCriteria": [
+        "After a successful swipe-left on the couple photo page, the message page is shown and the full provided message is visible on-screen (with line wrapping as needed).",
+        "Text is legible on iPad Chrome without horizontal scrolling, and the layout remains visually consistent with the existing romantic styling.",
+        "No backend changes are required for this message page."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/FinalLoveMessage.tsx",
+          "operation": "create",
+          "description": "Create a presentational component for the final screen that displays exactly: “Thank You for choosing me Sumaia. Thank you for caring. Thank you for loving the way you love. Thank you for existing and making this world beautiful for me. I LOVE YOU, Noor.” Use the existing romantic theme (pink/white palette, readable typography, comfortable spacing) and ensure responsive layout for iPad."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the new FinalLoveMessage component into the app flow so it is shown only after a successful swipe-left on the couple photo screen; keep the experience as a single-page UI state (no multi-URL routing)."
+        }
+      ]
+    }
+  ]
+}
